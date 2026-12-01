@@ -46,7 +46,7 @@ Use the following records:
 
 | Record | Required meaning |
 | --- | --- |
-| `profile.md` | Explicit user facts/preferences, LinkedIn profile URL and provenance, experience levels, story bank, separate coaching suggestions, and last update date |
+| `profile.md` | Explicit user facts/preferences, sourced LinkedIn background findings, LinkedIn profile URL and provenance, research sign-in/skip choice, actual access-verification status/date, experience levels, story bank, separate coaching suggestions, and last update date |
 | `contacts/index.md` | Stable local ID, display name, confirmed identity anchor, known profile URLs, and record path; pending matches remain explicitly unresolved |
 | Contact record | Confirmed identity and anchors, reusable sourced findings, communication observations, evidence gaps, last research date |
 | `event.md` | Event context, goal, format, date/time zone if supplied, preparation constraints, attendee IDs or unresolved candidates, user priority, approach order with reasons, research coverage |
@@ -56,6 +56,8 @@ Use the following records:
 | `follow-ups.md` | Drafts, their actual-note basis, outstanding commitments, and status; default status is `draft, not sent` |
 
 Dates should use ISO format; preserve source publication dates and access dates separately. For notes without a supplied meeting date, record the capture date and mark the meeting date unknown. Use the user's time zone for event interpretation. Do not invent precise event times or due dates.
+
+LinkedIn research access is scoped to the active profile and session. Record whether that user chose ready/skip and whether a signed-in interface was actually verified; a saved URL, another profile's choice, or an older ready status does not prove current authentication. Store no passwords, verification codes, cookies, tokens, browser-storage data, or account exports. Keep the read-only boundary in force for every profile. Save source-linked post findings and persona evidence separately from fictional practice conditions and actual interaction notes.
 
 ## Identity and safe filenames
 

@@ -47,7 +47,7 @@ Check proposed attachments and links against what actually exists. Do not claim 
 
 Save drafts in the event's `follow-ups.md` with the intended person, channel if supplied, actual-note basis, unresolved items, and status **draft, not sent**. Provide short wording options only when useful, rather than generating several near-identical messages by default.
 
-Sending, typing a message into a social platform, connection requests, and scheduling reminders are outside this drafting workflow. Proceed only if separately requested and under the applicable tool rules. Do not create an automation to track commitments automatically.
+**Drafting only: this skill never sends messages or posts anything to anyone, through LinkedIn, email, or another service.** Never open/fill an external composer, send connection requests or calendar invitations, or use a different tool/agent to bypass the boundary. If asked to send a draft, explain that the skill is research-only and provide the saved text for the user to copy/send manually; do not offer an approval-based exception. Local drafts and copy/export of local text remain supported. Do not create an automation to track commitments automatically.
 
 ## Improve future preparation
 

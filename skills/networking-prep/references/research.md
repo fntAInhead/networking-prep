@@ -25,15 +25,31 @@ Use company and event context when it explains the person's work or supplies a n
 
 ## Logged-in LinkedIn through computer use
 
+Start with [intake.md](intake.md#linkedin-research-access)'s sign-in/skip step when research access has not been established for this conversation. This applies to LinkedIn research on both the user's professional background and the people they want to meet. Honor a skip and continue with clearly identified alternatives.
+
 Load the installed computer-use skill and its required guidance before controlling the browser. Select the actual returned browser window, observe before acting, and follow its state-refresh and recovery rules. Keep this workflow in the existing logged-in session and the relevant profile/activity pages.
 
 If not previously covered in the conversation, briefly note that LinkedIn prohibits third-party automation, that account restrictions are possible, and that profile views can be visible. This notice does not make the activity LinkedIn-authorized. Preserve existing settings and avoid repetitive permission questions.
 
-Read visible About, Experience, relevant professional details, and recent authored posts where available. Distinguish original posts, reposts, and comments. Reposting or liking something does not establish agreement with every claim or prove a personal interest. Do not read unrelated messages, enumerate the user's contacts, export connection lists, or react to content.
+Read visible About, Experience, relevant professional details, and recent authored posts where available. Distinguish original posts, reposts, and comments. Reposting or liking something does not establish agreement with every claim or prove a personal interest. Never open/fill a message composer, read unrelated private messages, enumerate contacts, export connection lists, or change account state. Posting, commenting, reactions, reposts, invitations, messages, follow/unfollow, save/unsave, RSVPs/votes, and profile/settings changes are prohibited by this skill's hard read-only boundary. There is no approval-based sending exception and no workaround through another service/tool.
 
 Authentication, CAPTCHA, checkpoints, access warnings, rate limits, or subscription restrictions end automated navigation for that obstacle. Hand authentication back to the user; do not solve challenges or seek another technical route around the control. Continue with public sources or user-supplied material. If computer use is unavailable or fails after the computer-use skill's prescribed recovery, use the same fallback.
 
 Accept pasted text or supplied screenshots of the relevant profile/posts. Identify those as user-provided excerpts and record their limits. Never claim to have independently visited their underlying pages. A public search snippet may identify a candidate or suggest a lead but should not become an unqualified finding without inspection or corroboration.
+
+## Required post review and persona evidence
+
+When LinkedIn access is available, review the confirmed person's profile and own published text before finalizing tailored conversation topics or an evidence-informed persona. Include this in ordinary event preparation, not only after a separate user request. A public biography alone does not establish communication style.
+
+Use a varied bounded sample, generally up to ten substantive recent items over roughly six months. Prefer useful original writing and meaningful captions over a quota of near-identical reposts. Expand truncated original text where possible. More extensive review requires a concrete need; do not export or scrape a full feed.
+
+For each useful item, retain a source URL, publication date or displayed relative date, access date, content type, and concise finding. Distinguish the person's original writing, their own introduction to a share, and embedded third-party material. A repost without their own wording can supply context but cannot establish their writing style. Do not attribute a company's long caption to the person who shared it.
+
+Summarize observable tendencies with linked examples: tone, directness, length/structure, use of examples, credit given to others, and how a point connects to practical outcomes. State uncertainty and remember that professionally published posts may be edited or prepared with communications support. Do not infer a psychological type or private personality.
+
+Pass the evidence into a ready-to-use **hypothetical practice simulation**: grounded background, tentative communication choices and their evidence, unknowns, and separately labeled fictional conditions such as a short conversation window. Save it in the person brief or an event-specific practice-persona file and link it from the event record. Do not start roleplay unless requested.
+
+If access is skipped, blocked, or thin, record the gap and use available public/supplied material. Make recommendations explicitly provisional where needed; use neutral behavior for unsupported persona traits. Never fabricate a post, imply the profile was reviewed, or delay all useful preparation while seeking access. Refresh affected advice/persona when new evidence becomes available.
 
 ## Evidence quality and freshness
 
