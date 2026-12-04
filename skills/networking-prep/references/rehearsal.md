@@ -4,6 +4,8 @@
 
 Resolve the intended person and event from the conversation and saved records. Read the user's profile, event goal, and relevant brief. If no brief exists, build a small supported background from available evidence or offer a generic professional rehearsal clearly labeled as such. Do not guess a person's identity to start practice.
 
+Check the research coverage before presenting a person-specific communication style. Profile and own-post review should already be part of preparation under [research.md](research.md#required-post-review-and-persona-evidence). If accessible evidence is missing, review it first; honor any existing skip or request to proceed with limited evidence and identify the gap. Use neutral behavior for unsupported traits rather than claiming to know how the person speaks.
+
 Introduce the exercise as a **hypothetical practice simulation**. State the grounded background and any invented conditions briefly. Describe observed writing tendencies as uncertain evidence about public communication, not a complete personality model.
 
 Use the user's intended opener or let them begin. If they ask the simulated person to start, give one plausible opening and wait. Default to approximately four to six exchanges or the user's desired duration. Text exchange counts approximate a short encounter and do not measure actual speaking time.
@@ -15,6 +17,8 @@ Separate three ingredients in the brief or exercise header:
 - Sourced professional background, with evidence references.
 - Tentative public communication observations and their limits.
 - Fictional practice conditions, such as busy, receptive, brief answers, a skeptical follow-up, or a group interruption.
+
+Keep a compact evidence-to-behavior mapping: each tentative communication choice should point to reviewed original text or the person's own caption. Separate embedded third-party copy and bare reposts. Store a prepared persona with its source links and limitations so the user can rehearse without requesting another round of post research.
 
 When style evidence is sparse, use a neutral professional voice. Avoid imitating a distinctive voice closely or claiming to be the actual person. Use `Simulated [name]` for in-character replies.
 
@@ -46,3 +50,5 @@ Give a short account of what worked, two or three useful improvements, and concr
 Save concise feedback under the event's practice directory with contact/event IDs, scenario, date, observations, and retry suggestions. Mark the record **simulation feedback**. Save no full transcript unless requested, and do not copy generated exchanges into the research or real interaction records. Keep coaching suggestions out of established profile facts unless the user adopts them.
 
 A simulated agreement to meet, introduce someone, send a resume, or make a referral creates no real commitment. If the user later asks for a follow-up based only on a rehearsal, explain that no real interaction is recorded and offer a first-contact draft or ask what actually happened.
+
+The research-only boundary continues after rehearsal: never post, send a message, or open/fill an external composer on the user's behalf. Simulated requests or approvals do not authorize an external action. Keep any proposed follow-up in chat or local files for manual use.

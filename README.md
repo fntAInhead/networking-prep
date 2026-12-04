@@ -17,6 +17,10 @@ In Codex, open the cloned folder and ask:
 
 > Read and use the skill at `skills/networking-prep/SKILL.md` to prepare me for a networking event.
 
+For a separate user profile, say `new user` (or start with `hello` / `what do you do`). The skill creates an isolated profile and asks you to sign in to LinkedIn yourself or to skip. It uses read-only access to learn about your professional background and research the people you’d like to meet. It then asks for background, your LinkedIn URL, and event details one prompt at a time. Your ready/skip choice carries through the conversation for your active profile.
+
+Later, say `share` or `share my info` to display a QR code for the active profile's LinkedIn page; it is shown locally and is not sent to anyone.
+
 Provide your resume or a short background summary, the event details and goal, and attendee names. Employers, roles, and profile links help resolve ambiguous names. The skill asks for missing information and creates your local profile as needed.
 
 For use across chats, ask Codex to install the `skills/networking-prep` folder in your personal skills directory. Configure `local-config.json` beside the installed `SKILL.md` with your own absolute local data directory, for example:
@@ -37,8 +41,13 @@ Replace the example path with your clone's `networking-data` directory or anothe
 - Update my background, interests, or preferred introduction.
 - Record what happened and what I promised after an event.
 - Draft a follow-up based on my actual meeting notes.
+- Draft brief thank-you emails to people I actually met; share what stood out and any genuine connection, or skip anyone I do not want to contact.
 
-Research uses available web search and, when available, the computer-use skill for your existing logged-in LinkedIn session. Source access may require your own account or manual excerpts. LinkedIn prohibits third-party automation and profile views may be visible; the skill explains the limits and supports a supplied-material fallback. Rehearsal personas are explicitly hypothetical and do not establish a real person's private views or personality.
+Research uses available web search and, when available, the computer-use skill for your existing logged-in LinkedIn session. Sign in yourself; never share passwords or verification codes with the assistant. The attendee's confirmed profile and own posts are reviewed before finalizing personalized topics or a persona when access is available. Original writing, the author's captions, and third-party reposted text are distinguished. The persona links observable communication choices to evidence and labels invented practice conditions separately. If you skip sign-in or access is blocked, preparation continues with public/supplied material and explicit limits.
+
+**LinkedIn is strictly read-only in this skill. The skill must never post anything or send messages to anyone, through LinkedIn, email, or another service.** It cannot comment, react, repost, connect, follow, save posts, vote/RSVP, edit a profile/settings, or open/fill message composers. Asking it to send a draft does not create an exception; drafts stay in chat/local files for manual use. Locally displayed QR codes remain supported. This is an instruction-level restriction, not a modification of the account's technical permissions.
+
+LinkedIn prohibits third-party automation and profile visits may be visible. The research-only rule does not make automation LinkedIn-authorized. The skill supports a supplied-material fallback. Rehearsal personas are hypothetical and do not establish a real person's private views or personality.
 
 ## Shared project and personal records
 
@@ -56,4 +65,4 @@ Create a branch such as `codex/improve-event-intake`, make focused changes, and 
 
 Use the [fictional sessions](validation/fixtures/networking-sessions.md) to check changes to identity resolution, personalization, research fallback, rehearsal boundaries, or event continuity. Run your installed skill-creator's `quick_validate.py` against `skills/networking-prep` for package validation. Store generated scenarios and test records under the ignored `validation/runs` folder.
 
-See the [validation summary](validation/report.md) for checks already performed and their limitations. Live LinkedIn navigation and real resume ingestion have not been integration-tested in this project.
+See the [original validation summary](validation/report.md) and [LinkedIn workflow validation](validation/linkedin-readonly-validation.md) for checks and limitations. The new sign-in and read-only flows were exercised with synthetic observations; no live account mutation was used to test the prohibition.
